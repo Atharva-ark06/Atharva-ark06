@@ -1,4 +1,4 @@
-<!-- ATHARVA KULKARNI | GitHub Profile -->
+<!-- ATHARVA KULKARNI | GitHub Profile --> 
  
 <table align="center">
   <tr><td align="center" colspan="3"><img src="./assets/header.svg" width="850" alt="Atharva — securing the cyber frontier"/></td></tr>
