@@ -3,7 +3,7 @@
   <tr><td align="center" colspan="3"><img src="./assets/header.svg" width="850" alt="Atharva — securing the cyber frontier"/></td></tr>
   <tr>
   </tr> </table> </p> 
---- 
+---  
 
 - 🔐 Cybersecurity · Ethical Hacking · VAPT
 - 🌐 Network security · Traffic analysis · Security monitoring
